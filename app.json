@@ -20,6 +20,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      ["expo-video", { "supportsBackgroundPlayback": true }],
+      "expo-font",
+      "expo-web-browser",
+      "expo-splash-screen"
+    ]
   }
 }
