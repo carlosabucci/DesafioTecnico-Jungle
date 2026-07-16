@@ -2,10 +2,10 @@
 
 A landing page for a fictional AAA cyberpunk RPG, built as a technical challenge for **Jungle Gaming**.
 
+<video src="https://github.com/carlosabucci/DesafioTecnico-Jungle/blob/main/assets/media/video.mp4" width="640"></video>   
+
 Single Expo/React Native codebase, shipped to the browser via `react-native-web` — same components that would run on iOS/Android are what render the web build, no parallel web-only implementation.
-<video width="640" controls>
-  <source src="assets/media/video.mp4" type="video/mp4">
-</video>   
+ 
 ## Tech stack
 
 - **Expo** (React Native + `react-native-web`) — TypeScript, strict mode
